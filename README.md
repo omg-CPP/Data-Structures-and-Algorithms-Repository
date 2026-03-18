@@ -1,4 +1,4 @@
 # Data-Structures-and-Algorithms-Repository
 This is my DSA preparation Github Repository
-br
+<br>
 Author : Om Gupta
